@@ -1,7 +1,7 @@
 {
   "name": "lid-justguard-tool",
-  "version": "1.9.7",
-  "description": "LET IT DIE 5.0.1.0 offline Just Guard timing, melee elemental protection and Groggy patch/restore tool",
+  "version": "1.9.8",
+  "description": "LET IT DIE offline Just Guard timing, melee elemental protection and Groggy patch/restore tool",
   "license": "MIT",
   "private": false,
   "engines": {
